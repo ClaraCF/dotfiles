@@ -1,0 +1,27 @@
+* {
+    font-family: "Google Sans Code";
+    font-size: 16px;
+}
+
+/* Color scheme: Catppuccin Frappé */
+@import url("styles/frappe.css");
+
+.background {
+    background: @base;
+}
+
+/* start */
+@import url("styles/workspaces.css");
+@import url("styles/monitor.css");
+
+/* center */
+@import url("styles/music.css");
+
+/* end */
+@import url("styles/inhibit.css");
+@import url("styles/volume.css");
+@import url("styles/iwd.css");
+@import url("styles/brightness.css");
+@import url("styles/battery.css");
+@import url("styles/clock.css");
+@import url("styles/tray.css");

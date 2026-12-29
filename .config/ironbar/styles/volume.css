@@ -1,0 +1,31 @@
+/*
+.volume	Volume widget button.
+.volume .sink	Volume widget sink (speaker) label.
+.volume .source	Volume widget source (microphone) label.
+.popup-volume	Volume popup box.
+.popup-volume .device-box	Box for the device volume controls.
+.popup-volume .device-box .sink-box	Box for the sink volume controls.
+.popup-volume .device-box .source-box	Box for the source volume controls.
+.popup-volume .device-box .device-selector	Default device dropdown selector.
+.popup-volume .device-box .slider	Device volume slider.
+.popup-volume .device-box .btn-mute	Device volume mute toggle button.
+.popup-volume .apps-box	Parent box for the application volume controls.
+.popup-volume .apps-box .sink-input-box	Parent box for the application volume controls (sink inputs).
+.popup-volume .apps-box .source-output-box	Parent box for the application volume controls (source outputs).
+.popup-volume .apps-box .app-box	Box for an individual application volume controls (all).
+.popup-volume .apps-box .app-box.input-box	Box for an individual application volume controls (sink input only).
+.popup-volume .apps-box .app-box.output-box	Box for an individual application volume controls (source output only).
+.popup-volume .apps-box .app-box .title	Name of the application playback stream.
+.popup-volume .apps-box .app-box .slider	Application volume slider.
+.popup-volume .apps-box .app-box .btn-mute	Application volume mute toggle button.
+*/
+
+.volume {
+    margin: 0.5rem 0.25rem 0.6rem;
+    padding: 0rem 1rem 0rem 1rem;
+    background: @crust;
+    box-shadow: none;
+    border-radius: 0rem;
+    border-bottom: 0.1rem solid @maroon;
+    color: @maroon;
+}

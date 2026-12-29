@@ -1,0 +1,13 @@
+[[end]]
+type = "clock"
+show_if = "#show_clock"
+on_click_right = "~/.config/ironbar/scripts/toggle_date.sh"
+format = "  %H:%M"
+
+[[end]]
+type = "clock"
+show_if = "#show_date"
+on_click_right = "~/.config/ironbar/scripts/toggle_date.sh"
+format = "  %d/%m/%Y"
+
+

@@ -1,0 +1,216 @@
+position = "top"
+height = 40
+
+[ironvar_defaults]
+show_clock = true
+show_date = false
+
+[[start]]
+type = "workspaces"
+favorites = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+format = ""
+
+[[start]]
+type = "sys_info"
+class = "cpu"
+interval = 2
+format = [
+    "   {cpu_percent@mean:1}%",
+]
+
+[[start]]
+type = "sys_info"
+class = "memory"
+interval = 2
+format = [
+    "   {memory_percent:1:.0}%",
+]
+
+[[start]]
+type = "sys_info"
+class = "swap"
+interval = 2
+format = [
+    "󰓡  {swap_percent:1:.0}%",
+]
+
+[[start]]
+type = "sys_info"
+class = "temp"
+interval = 2
+format = [
+    " {temp_c@dell_smm CPU:1:.0}° / {temp_c@amdgpu edge:1:.0}°",
+    #" {disk_read@sum}/{disk_write@sum}",
+    #" 󰓢 {net_up@wlan0}/{net_down@wlan0}"
+]
+
+[[center]]
+type = "music"
+format = "󰝚  {title}"
+
+[[end]]
+type = "inhibit"
+durations = ["inf"]
+format_on = ""
+format_off = ""
+
+[[end]]
+type = "volume"
+
+[[end]]
+type = "script"
+name = "iwd"
+class = "iwd"
+cmd = "~/.config/ironbar/scripts/network.sh"
+mode = "poll"
+interval = 5000
+
+[[end]]
+type = "brightness"
+
+[[end]]
+type = "battery"
+show_icon = false
+use_default_profiles = false
+format = "󰁹 {percentage}%"  # 100% discharging
+
+# --- Discharging profiles ---
+[end.profiles.discharging_90]
+format = "󰂂 {percentage}%"
+[end.profiles.discharging_90.when]
+percent = 90
+charging = false
+
+[end.profiles.discharging_80]
+format = "󰂁 {percentage}%"
+[end.profiles.discharging_80.when]
+percent = 80
+charging = false
+
+[end.profiles.discharging_70]
+format = "󰂀 {percentage}%"
+[end.profiles.discharging_70.when]
+percent = 70
+charging = false
+
+[end.profiles.discharging_60]
+format = "󰁿 {percentage}%"
+[end.profiles.discharging_60.when]
+percent = 60
+charging = false
+
+[end.profiles.discharging_50]
+format = "󰁾 {percentage}%"
+[end.profiles.discharging_50.when]
+percent = 50
+charging = false
+
+[end.profiles.discharging_40]
+format = "󰁽 {percentage}%"
+[end.profiles.discharging_40.when]
+percent = 40
+charging = false
+
+[end.profiles.discharging_30]
+format = "󰁼 {percentage}%"
+[end.profiles.discharging_30.when]
+percent = 30
+charging = false
+
+[end.profiles.discharging_20]
+format = "󰁻 {percentage}%"
+[end.profiles.discharging_20.when]
+percent = 20
+charging = false
+
+[end.profiles.discharging_10]
+format = "󰁺 {percentage}%"
+[end.profiles.discharging_10.when]
+percent = 10
+charging = false
+
+[end.profiles.alert]
+format = "󰂃 {percentage}%"
+[end.profiles.alert.when]
+percent = 5
+charging = false
+
+# --- Charging profiles ---
+[end.profiles.charging_100]
+format = "󰁹󱐋 {percentage}%"
+[end.profiles.charging_100.when]
+percent = 100
+charging = true
+
+[end.profiles.charging_90]
+format = "󰂂󱐋 {percentage}%"
+[end.profiles.charging_90.when]
+percent = 90
+charging = true
+
+[end.profiles.charging_80]
+format = "󰂁󱐋 {percentage}%"
+[end.profiles.charging_80.when]
+percent = 80
+charging = true
+
+[end.profiles.charging_70]
+format = "󰂀󱐋 {percentage}%"
+[end.profiles.charging_70.when]
+percent = 70
+charging = true
+
+[end.profiles.charging_60]
+format = "󰁿󱐋 {percentage}%"
+[end.profiles.charging_60.when]
+percent = 60
+charging = true
+
+[end.profiles.charging_50]
+format = "󰁾󱐋 {percentage}%"
+[end.profiles.charging_50.when]
+percent = 50
+charging = true
+
+[end.profiles.charging_40]
+format = "󰁽󱐋 {percentage}%"
+[end.profiles.charging_40.when]
+percent = 40
+charging = true
+
+[end.profiles.charging_30]
+format = "󰁼󱐋 {percentage}%"
+[end.profiles.charging_30.when]
+percent = 30
+charging = true
+
+[end.profiles.charging_20]
+format = "󰁻󱐋 {percentage}%"
+[end.profiles.charging_20.when]
+percent = 20
+charging = true
+
+[end.profiles.charging_10]
+format = "󰁺󱐋 {percentage}%"
+[end.profiles.charging_10.when]
+percent = 10
+charging = true
+
+[[end]]
+type = "clock"
+show_if = "#show_clock"
+on_click_right = "~/.config/ironbar/scripts/toggle_date.sh"
+format = "  %H:%M"
+
+[[end]]
+type = "clock"
+show_if = "#show_date"
+on_click_right = "~/.config/ironbar/scripts/toggle_date.sh"
+format = "  %d/%m/%Y"
+
+
+[[end]]
+type = "tray"
+icon_size = 20
+prefer_theme_icons = true
+

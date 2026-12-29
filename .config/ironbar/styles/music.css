@@ -1,0 +1,90 @@
+/*
+.music	Tray widget button
+.music .contents	Tray widget button contents box
+.music .contents .icon	Tray widget button icon (any type)
+.music .contents .text-icon	Tray widget button icon (textual only)
+.music .contents .image	Tray widget button icon (image only)
+.popup-music	Popup box
+.popup-music .album-art	Album art image inside popup box
+.popup-music .title	Track title container inside popup box
+.popup-music .title .icon-box	Track title icon container inside popup box
+.popup-music .title .icon-box .icon	Track title icon inside its container (any type)
+.popup-music .title .icon-box .text-icon	Track title icon inside its container (textual only)
+.popup-music .title .icon-box .image	Track title icon inside its container (image only)
+.popup-music .title .label	Track title label inside popup box
+.popup-music .album	Track album container inside popup box
+.popup-music .album .icon-box	Track album icon container inside popup box
+.popup-music .album .icon-box .icon	Track album icon inside its container (any type)
+.popup-music .album .icon-box .text-icon	Track album icon inside its container (textual only)
+.popup-music .album .icon-box .image	Track album icon inside its container (image only)
+.popup-music .album .label	Track album label inside popup box
+.popup-music .artist	Track artist container inside popup box
+.popup-music .artist .icon-box	Track artist icon container inside popup box
+.popup-music .artist .icon-box .icon	Track artist icon inside its container (any type)
+.popup-music .artist .icon-box .text-icon	Track artist icon inside its container (textual only)
+.popup-music .artist .icon-box .image	Track artist icon inside its container (image only)
+.popup-music .artist .label	Track artist label inside popup box
+.popup-music .controls	Controls container inside popup box
+.popup-music .controls .btn-prev	Previous button inside popup box
+.popup-music .controls .btn-play	Play button inside popup box
+.popup-music .controls .btn-pause	Pause button inside popup box
+.popup-music .controls .btn-next	Next button inside popup box
+.popup-music .volume	Volume container inside popup box
+.popup-music .volume .slider	Slider inside volume container
+.popup-music .volume .icon	Icon inside volume container
+.popup-music .progress	Progress (seek) bar container
+.popup-music .progress .slider	Slider inside progress container
+.popup-music .progress .label	Duration label inside progress container
+*/
+
+@import url("frappe.css");
+
+.music {
+    background: @crust;
+    color: @mauve;
+    margin: 0.5rem 0.25rem 0.5rem 0.5rem;
+    padding: 0rem 0.5rem 0rem 0.5rem;
+    border: none;
+    box-shadow: none;
+}
+
+window,
+popover,
+popover > contents {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+}
+
+.popup-music {
+    background: @base;
+    border: 0.25rem solid @overlay0;
+    margin: 0rem;
+    padding: 1rem;
+}
+
+scale trough slider,            /* Slider thumb */
+scale trough highlight {        /* Slider bar (filled) */
+    background-color: @mauve;
+    background-image: none;
+    border-color: @mauve;
+    box-shadow: none;
+}
+
+/* Slider bar (unfilled) */
+scale trough {
+  background-color: @overlay0;
+}
+
+button {
+    background-image: none;
+    background-color: @surface0;
+}
+
+/* Volume module overrides the volume from the popup. Amazing. */
+.popup-music .volume {
+    color: @text;
+    background-color: @base;
+    border: none;
+}

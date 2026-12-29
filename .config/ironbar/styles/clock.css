@@ -1,0 +1,9 @@
+.clock {
+    background: @crust;
+    color: @blue;
+    margin: 0.5rem 0.25rem 0.6rem;
+    padding: 0rem 1rem 0rem 1rem;
+    box-shadow: none;
+    border-radius: 0rem;
+    border-bottom: 0.1rem solid @blue;
+}

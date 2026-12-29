@@ -1,0 +1,35 @@
+.battery {
+    font-family: "Font Awesome 7 Free";
+    font-size: 20px;
+    background: @crust;
+    color: @green;
+    margin: 0.5rem 0.25rem 0.6rem;
+    padding: 0rem 1rem 0rem 1rem;
+    box-shadow: none;
+    border-radius: 0rem;
+    border-bottom: 0.1rem solid @green;
+}
+
+@keyframes battery-low {
+    0%  {background-color: @crust; color: @red;}
+    50% {background-color: @red; color: @crust;}
+    100%  {background-color: @crust; color: @red;}
+}
+
+.battery.profile-discharging_30,
+.battery.profile-discharging_20,
+.battery.profile-discharging_10 {
+    background: @crust;
+    border-bottom: 0.1rem solid @red;
+    animation-name: battery-low;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+.battery.profile-alert {
+    background: @crust;
+    border-bottom: 0.1rem solid @red;
+    animation-name: battery-low;
+    animation-duration: 0.3s;
+    animation-iteration-count: infinite;
+}

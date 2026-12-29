@@ -1,0 +1,17 @@
+.iwd {
+    margin: 0.5rem 0.25rem 0.6rem;
+    padding: 0rem 1rem 0rem 1rem;
+    background: @crust;
+}
+
+.iwd.connected {
+    box-shadow: none;
+    border-radius: 0rem;
+    border-bottom: 0.1rem solid @sapphire;
+}
+
+.iwd.disconnected {
+    box-shadow: none;
+    border-radius: 0rem;
+    border-bottom: 0.1rem solid @red;
+}

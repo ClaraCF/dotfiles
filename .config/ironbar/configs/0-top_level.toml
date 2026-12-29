@@ -1,0 +1,7 @@
+position = "top"
+height = 40
+
+[ironvar_defaults]
+show_clock = true
+show_date = false
+

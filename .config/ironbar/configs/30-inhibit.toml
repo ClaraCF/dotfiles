@@ -1,0 +1,6 @@
+[[end]]
+type = "inhibit"
+durations = ["inf"]
+format_on = ""
+format_off = ""
+

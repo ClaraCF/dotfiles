@@ -1,0 +1,128 @@
+[[end]]
+type = "battery"
+show_icon = false
+use_default_profiles = false
+format = "󰁹 {percentage}%"  # 100% discharging
+
+# --- Discharging profiles ---
+[end.profiles.discharging_90]
+format = "󰂂 {percentage}%"
+[end.profiles.discharging_90.when]
+percent = 90
+charging = false
+
+[end.profiles.discharging_80]
+format = "󰂁 {percentage}%"
+[end.profiles.discharging_80.when]
+percent = 80
+charging = false
+
+[end.profiles.discharging_70]
+format = "󰂀 {percentage}%"
+[end.profiles.discharging_70.when]
+percent = 70
+charging = false
+
+[end.profiles.discharging_60]
+format = "󰁿 {percentage}%"
+[end.profiles.discharging_60.when]
+percent = 60
+charging = false
+
+[end.profiles.discharging_50]
+format = "󰁾 {percentage}%"
+[end.profiles.discharging_50.when]
+percent = 50
+charging = false
+
+[end.profiles.discharging_40]
+format = "󰁽 {percentage}%"
+[end.profiles.discharging_40.when]
+percent = 40
+charging = false
+
+[end.profiles.discharging_30]
+format = "󰁼 {percentage}%"
+[end.profiles.discharging_30.when]
+percent = 30
+charging = false
+
+[end.profiles.discharging_20]
+format = "󰁻 {percentage}%"
+[end.profiles.discharging_20.when]
+percent = 20
+charging = false
+
+[end.profiles.discharging_10]
+format = "󰁺 {percentage}%"
+[end.profiles.discharging_10.when]
+percent = 10
+charging = false
+
+[end.profiles.alert]
+format = "󰂃 {percentage}%"
+[end.profiles.alert.when]
+percent = 5
+charging = false
+
+# --- Charging profiles ---
+[end.profiles.charging_100]
+format = "󰁹󱐋 {percentage}%"
+[end.profiles.charging_100.when]
+percent = 100
+charging = true
+
+[end.profiles.charging_90]
+format = "󰂂󱐋 {percentage}%"
+[end.profiles.charging_90.when]
+percent = 90
+charging = true
+
+[end.profiles.charging_80]
+format = "󰂁󱐋 {percentage}%"
+[end.profiles.charging_80.when]
+percent = 80
+charging = true
+
+[end.profiles.charging_70]
+format = "󰂀󱐋 {percentage}%"
+[end.profiles.charging_70.when]
+percent = 70
+charging = true
+
+[end.profiles.charging_60]
+format = "󰁿󱐋 {percentage}%"
+[end.profiles.charging_60.when]
+percent = 60
+charging = true
+
+[end.profiles.charging_50]
+format = "󰁾󱐋 {percentage}%"
+[end.profiles.charging_50.when]
+percent = 50
+charging = true
+
+[end.profiles.charging_40]
+format = "󰁽󱐋 {percentage}%"
+[end.profiles.charging_40.when]
+percent = 40
+charging = true
+
+[end.profiles.charging_30]
+format = "󰁼󱐋 {percentage}%"
+[end.profiles.charging_30.when]
+percent = 30
+charging = true
+
+[end.profiles.charging_20]
+format = "󰁻󱐋 {percentage}%"
+[end.profiles.charging_20.when]
+percent = 20
+charging = true
+
+[end.profiles.charging_10]
+format = "󰁺󱐋 {percentage}%"
+[end.profiles.charging_10.when]
+percent = 10
+charging = true
+

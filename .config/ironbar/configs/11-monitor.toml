@@ -1,0 +1,34 @@
+[[start]]
+type = "sys_info"
+class = "cpu"
+interval = 2
+format = [
+    "   {cpu_percent@mean:1}%",
+]
+
+[[start]]
+type = "sys_info"
+class = "memory"
+interval = 2
+format = [
+    "   {memory_percent:1:.0}%",
+]
+
+[[start]]
+type = "sys_info"
+class = "swap"
+interval = 2
+format = [
+    "󰓡  {swap_percent:1:.0}%",
+]
+
+[[start]]
+type = "sys_info"
+class = "temp"
+interval = 2
+format = [
+    " {temp_c@dell_smm CPU:1:.0}° / {temp_c@amdgpu edge:1:.0}°",
+    #" {disk_read@sum}/{disk_write@sum}",
+    #" 󰓢 {net_up@wlan0}/{net_down@wlan0}"
+]
+
