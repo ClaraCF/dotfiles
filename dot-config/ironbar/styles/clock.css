@@ -1,3 +1,10 @@
+/*
+.clock	Clock widget button
+.popup-clock	Clock popup box
+.popup-clock .calendar-clock	Clock inside the popup
+.popup-clock .calendar	Calendar widget inside the popup. GTK provides some OOTB styling options for this
+*/
+
 .clock {
     background: @crust;
     color: @blue;
@@ -6,4 +13,51 @@
     box-shadow: none;
     border-radius: 0rem;
     border-bottom: 0.1rem solid @blue;
+}
+
+window,
+popover,
+popover > contents {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+}
+
+.popup-clock {
+    background: @base;
+    border: 0.25rem solid @overlay0;
+    margin: 0rem;
+    padding: 1rem;
+}
+
+.popup-clock .calendar-clock {
+    background: @base;
+    box-shadow: none;
+    margin-bottom: 0.5rem;
+}
+
+.popup-clock .calendar {
+    background: @mantle;
+    box-shadow: none;
+}
+
+.popup-clock .calendar > header > button,
+.popup-clock .calendar > header {
+  background-color: @surface0;
+}
+
+.popup-clock .calendar > header > button:hover {
+  background-color: @surface1;
+}
+
+.calendar .day-number:selected {
+    background-color: @sapphire;
+    color: @crust;
+}
+
+.calendar .today,
+.calendar .today:selected {
+    background-color: @blue;
+    color: @crust;
 }
