@@ -1,4 +1,7 @@
 [[center]]
 type = "music"
+player_type = "mpris"
+truncate = "end"
+tooltip = "󰝚  {{playerctl metadata title}}"
 format = "󰝚  {title}"
 
